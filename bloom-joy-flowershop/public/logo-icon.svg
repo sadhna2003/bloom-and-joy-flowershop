@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="#25c2c2" stroke="#25c2c2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-icon lucide-circle">
+  <circle cx="12" cy="12" r="10"/>
+  <g transform="translate(12,12) scale(0.6) translate(-12,-12)" stroke="white" fill="none">
+    <path d="M12 16.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 1 1 4.5 4.5 4.5 4.5 0 1 1-4.5 4.5"/>
+    <path d="M12 7.5V9"/>
+    <path d="M7.5 12H9"/>
+    <path d="M16.5 12H15"/>
+    <path d="M12 16.5V15"/>
+    <path d="m8 8 1.88 1.88"/>
+    <path d="M14.12 9.88 16 8"/>
+    <path d="m8 16 1.88-1.88"/>
+    <path d="M14.12 14.12 16 16"/>
+  </g>
+</svg>
